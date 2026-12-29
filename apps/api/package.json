@@ -1,0 +1,57 @@
+{
+  "name": "@petshelf/api",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "prisma": {
+    "seed": "tsc -p prisma/tsconfig.json && node dist-test/seed/seed.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "dev": "tsc -p tsconfig.json --watch",
+    "lint": "eslint src --max-warnings 0",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "tsc -p tsconfig.json && node --test \"dist/**/*.spec.js\"",
+    "test:unit": "tsc -p tsconfig.json && node --test \"dist/**/*.spec.js\"",
+    "test:int": "tsc -p tsconfig.test.json && node --test --test-concurrency=1 --test-reporter=spec \"dist-test/test/**/*.int-spec.js\"",
+    "bench:checkout": "tsc -p tsconfig.test.json && node dist-test/test/checkout-p95.bench.js",
+    "bench:search": "tsc -p tsconfig.test.json && node dist-test/test/search-p95.bench.js",
+    "openapi:export": "tsc -p tsconfig.json && node dist/scripts/export-openapi.js",
+    "openapi:generate": "tsc -p tsconfig.json && node dist/scripts/export-openapi.js",
+    "seed:prod": "tsc -p prisma/tsconfig.json && node dist-test/seed/seed.prod.js"
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.1197.0",
+    "@aws-sdk/s3-request-presigner": "^3.1197.0",
+    "@nestjs/common": "^12.7.6",
+    "@nestjs/config": "^12.1.2",
+    "@nestjs/core": "^12.7.6",
+    "@nestjs/platform-express": "^12.7.6",
+    "@nestjs/swagger": "^12.2.0",
+    "@petshelf/shared-types": "workspace:*",
+    "@prisma/client": "6.19.3",
+    "@sentry/node": "^11.29.0",
+    "argon2": "^0.45.3",
+    "bullmq": "^6.9.2",
+    "cookie-parser": "^1.4.7",
+    "helmet": "^9.0.0",
+    "ioredis": "^6.2.0",
+    "jsonwebtoken": "^9.0.3",
+    "nestjs-pino": "^5.3.2",
+    "pino": "^10.4.0",
+    "pino-http": "^11.0.0",
+    "reflect-metadata": "^0.2.2",
+    "rxjs": "^7.8.2",
+    "sharp": "^0.35.6",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@testcontainers/postgresql": "^12.2.3",
+    "@types/cookie-parser": "^1.4.10",
+    "@types/express": "^5.0.6",
+    "@types/jsonwebtoken": "^9.0.10",
+    "@types/node": "^22.10.5",
+    "prisma": "^6.2.1",
+    "typescript": "^5.7.3"
+  }
+}

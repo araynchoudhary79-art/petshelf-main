@@ -1,0 +1,93 @@
+name: petshelf
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: petshelf-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-petshelf}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-petshelf_dev_password}
+      POSTGRES_DB: ${POSTGRES_DB:-petshelf}
+    ports:
+      - "${POSTGRES_PORT:-5432}:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test:
+        [
+          "CMD-SHELL",
+          "pg_isready -U ${POSTGRES_USER:-petshelf} -d ${POSTGRES_DB:-petshelf}",
+        ]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+      start_period: 5s
+
+  redis:
+    image: redis:7-alpine
+    container_name: petshelf-redis
+    restart: unless-stopped
+    command: ["redis-server", "--appendonly", "yes"]
+    ports:
+      - "${REDIS_PORT:-6379}:6379"
+    volumes:
+      - redis_data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+      start_period: 3s
+
+  minio:
+    image: minio/minio:latest
+    container_name: petshelf-minio
+    restart: unless-stopped
+    command: server /data --console-address ":9001"
+    environment:
+      MINIO_ROOT_USER: ${MINIO_ROOT_USER:-local_r2_access_key}
+      MINIO_ROOT_PASSWORD: ${MINIO_ROOT_PASSWORD:-local_r2_secret_key}
+    ports:
+      - "${MINIO_API_PORT:-9000}:9000"
+      - "${MINIO_CONSOLE_PORT:-9001}:9001"
+    volumes:
+      - minio_data:/data
+    healthcheck:
+      test: ["CMD", "mc", "ready", "local"]
+      interval: 5s
+      timeout: 5s
+      retries: 12
+      start_period: 5s
+
+  minio-init:
+    image: minio/mc:latest
+    container_name: petshelf-minio-init
+    depends_on:
+      minio:
+        condition: service_healthy
+    environment:
+      MINIO_ROOT_USER: ${MINIO_ROOT_USER:-local_r2_access_key}
+      MINIO_ROOT_PASSWORD: ${MINIO_ROOT_PASSWORD:-local_r2_secret_key}
+      R2_BUCKET_PUBLIC: ${R2_BUCKET_PUBLIC:-petshelf-public-dev}
+      R2_BUCKET_PRIVATE: ${R2_BUCKET_PRIVATE:-petshelf-private-dev}
+    entrypoint:
+      - /bin/sh
+      - -c
+      - |
+        set -e
+        mc alias set local http://minio:9000 "$$MINIO_ROOT_USER" "$$MINIO_ROOT_PASSWORD"
+        mc mb --ignore-existing "local/$$R2_BUCKET_PUBLIC"
+        mc mb --ignore-existing "local/$$R2_BUCKET_PRIVATE"
+        mc anonymous set download "local/$$R2_BUCKET_PUBLIC"
+        mc anonymous set none "local/$$R2_BUCKET_PRIVATE"
+        echo "MinIO buckets initialized: $$R2_BUCKET_PUBLIC (public-read), $$R2_BUCKET_PRIVATE (private)"
+    restart: "no"
+
+volumes:
+  postgres_data:
+    name: petshelf_postgres_data
+  redis_data:
+    name: petshelf_redis_data
+  minio_data:
+    name: petshelf_minio_data

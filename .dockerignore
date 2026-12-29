@@ -1,0 +1,15 @@
+.git
+.github
+.husky
+.env
+.env.*
+!.env.example
+node_modules
+**/node_modules
+.next
+**/dist
+.turbo
+coverage
+tests
+*.log
+docker-compose.yml

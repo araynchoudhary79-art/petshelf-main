@@ -1,0 +1,8 @@
+# Core Backend & Commerce Engine (Shahab)
+apps/api/prisma/ @shahab
+apps/api/src/modules/auth/ @shahab
+apps/api/src/modules/cart/ @shahab
+apps/api/src/modules/orders/ @shahab
+apps/api/src/modules/payments/ @shahab
+apps/api/src/modules/ledger/ @shahab
+packages/shared-types/ @shahab

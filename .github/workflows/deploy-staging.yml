@@ -1,0 +1,123 @@
+name: Deploy Staging
+
+on:
+  workflow_run:
+    workflows: ["CI"]
+    types:
+      - completed
+    branches:
+      - main
+  workflow_dispatch:
+
+concurrency:
+  group: deploy-staging
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+  packages: write
+
+env:
+  REGISTRY: ghcr.io
+  API_IMAGE_NAME: ${{ github.repository }}-api
+
+jobs:
+  build-and-push-api:
+    name: Build & Push API Image
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    if: >-
+      github.event_name == 'workflow_dispatch' ||
+      (github.event.workflow_run.conclusion == 'success' &&
+       github.event.workflow_run.event == 'push' &&
+       github.event.workflow_run.head_branch == 'main')
+    outputs:
+      image_tag: ${{ steps.meta.outputs.image_tag }}
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.workflow_run.head_sha || github.sha }}
+
+      - name: Compute image tag
+        id: meta
+        run: |
+          SHA="${{ github.event.workflow_run.head_sha || github.sha }}"
+          IMAGE_NAME="$(echo "${API_IMAGE_NAME}" | tr '[:upper:]' '[:lower:]')"
+          echo "image_name=${IMAGE_NAME}" >> "$GITHUB_OUTPUT"
+          echo "image_tag=${REGISTRY}/${IMAGE_NAME}:staging-${SHA::7}" >> "$GITHUB_OUTPUT"
+
+      - name: Log in to GitHub Container Registry
+        uses: docker/login-action@v3
+        with:
+          registry: ${{ env.REGISTRY }}
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Set up Docker Buildx
+        uses: docker/setup-buildx-action@v3
+
+      - name: Build and push API Docker image
+        uses: docker/build-push-action@v6
+        with:
+          context: .
+          file: docker/api.Dockerfile
+          push: true
+          tags: |
+            ${{ steps.meta.outputs.image_tag }}
+            ${{ env.REGISTRY }}/${{ steps.meta.outputs.image_name }}:staging-latest
+          cache-from: type=gha
+          cache-to: type=gha,mode=max
+
+  deploy:
+    name: Deploy to Mumbai Staging
+    needs: build-and-push-api
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment:
+      name: staging
+      url: https://staging.petshelf.in
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.workflow_run.head_sha || github.sha }}
+
+      - name: Deploy API image to Mumbai Staging (ap-south-1)
+        env:
+          API_IMAGE: ${{ needs.build-and-push-api.outputs.image_tag }}
+          DATABASE_URL: ${{ secrets.STAGING_DATABASE_URL }}
+          REDIS_URL: ${{ secrets.STAGING_REDIS_URL }}
+          CORS_ALLOWED_ORIGINS: ${{ secrets.STAGING_CORS_ALLOWED_ORIGINS }}
+          JWT_ACCESS_SECRET: ${{ secrets.STAGING_JWT_ACCESS_SECRET }}
+          JWT_REFRESH_SECRET: ${{ secrets.STAGING_JWT_REFRESH_SECRET }}
+          ENCRYPTION_KEY_HEX: ${{ secrets.STAGING_ENCRYPTION_KEY_HEX }}
+          RAZORPAY_KEY_ID: ${{ secrets.STAGING_RAZORPAY_KEY_ID }}
+          RAZORPAY_KEY_SECRET: ${{ secrets.STAGING_RAZORPAY_KEY_SECRET }}
+          RAZORPAY_WEBHOOK_SECRET: ${{ secrets.STAGING_RAZORPAY_WEBHOOK_SECRET }}
+          R2_ENDPOINT: ${{ secrets.STAGING_R2_ENDPOINT }}
+          R2_ACCESS_KEY_ID: ${{ secrets.STAGING_R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.STAGING_R2_SECRET_ACCESS_KEY }}
+          R2_BUCKET_PUBLIC: ${{ secrets.STAGING_R2_BUCKET_PUBLIC }}
+          R2_BUCKET_PRIVATE: ${{ secrets.STAGING_R2_BUCKET_PRIVATE }}
+          SENTRY_DSN: ${{ secrets.STAGING_SENTRY_DSN }}
+          PORT: "4000"
+        run: |
+          echo "Deploying ${API_IMAGE} to ap-south-1 staging (attach platform deploy CLI here)"
+          echo "Ensure container runs ./api-entrypoint.sh for Prisma migrate deploy before serving."
+
+      - name: Deploy Web to Mumbai Staging (ap-south-1)
+        env:
+          NEXT_PUBLIC_API_URL: ${{ secrets.STAGING_NEXT_PUBLIC_API_URL }}
+          NEXT_PUBLIC_SENTRY_DSN: ${{ secrets.STAGING_NEXT_PUBLIC_SENTRY_DSN }}
+        run: |
+          echo "Deploying @petshelf/web to ap-south-1 staging (attach platform deploy CLI here)"
+
+      - name: Run Staging smoke checks (/health + x-request-id)
+        env:
+          R2_PUBLIC_BASE_URL: ${{ secrets.STAGING_R2_PUBLIC_BASE_URL }}
+        run: |
+          chmod +x docker/STAGING_SMOKE.sh
+          ./docker/STAGING_SMOKE.sh https://staging.petshelf.in https://api-staging.petshelf.in

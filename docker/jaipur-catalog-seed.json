@@ -1,0 +1,954 @@
+[
+  {
+    "title": "Royal Canin Maxi Adult Dry Dog Food",
+    "description": "Balanced nutrition for large breed adult dogs aged 15 months to 5 years with high digestibility.",
+    "brand": "Royal Canin",
+    "category": "Dog Dry Food",
+    "species": "DOG",
+    "lifeStage": "ADULT",
+    "breedSize": "LARGE_GIANT",
+    "isConsumable": true,
+    "consumableNotes": "Best before 18 months from manufacture. Store in cool dry place.",
+    "variants": [
+      {
+        "label": "4 kg",
+        "sku": "RC-MAXI-AD-4KG",
+        "mrpPaise": 340000,
+        "sellingPricePaise": 315000,
+        "stockCount": 14,
+        "gstPercent": 18
+      },
+      {
+        "label": "10 kg",
+        "sku": "RC-MAXI-AD-10KG",
+        "mrpPaise": 760000,
+        "sellingPricePaise": 699000,
+        "stockCount": 3,
+        "gstPercent": 18
+      }
+    ]
+  },
+  {
+    "title": "Pedigree Puppy Chicken & Milk Dry Food",
+    "description": "Complete puppy nutrition with DHA and calcium for healthy bone and brain development.",
+    "brand": "Pedigree",
+    "category": "Dog Dry Food",
+    "species": "DOG",
+    "lifeStage": "PUPPY_KITTEN",
+    "breedSize": "ALL_BREEDS",
+    "isConsumable": true,
+    "consumableNotes": "12 months shelf life. Reseal pouch tightly after each feed.",
+    "variants": [
+      {
+        "label": "1.2 kg",
+        "sku": "PED-PUP-CM-1200G",
+        "mrpPaise": 32000,
+        "sellingPricePaise": 29500,
+        "stockCount": 28,
+        "gstPercent": 18
+      },
+      {
+        "label": "3 kg",
+        "sku": "PED-PUP-CM-3KG",
+        "mrpPaise": 75000,
+        "sellingPricePaise": 68900,
+        "stockCount": 19,
+        "gstPercent": 18
+      },
+      {
+        "label": "10 kg",
+        "sku": "PED-PUP-CM-10KG",
+        "mrpPaise": 225000,
+        "sellingPricePaise": 205000,
+        "stockCount": 0,
+        "gstPercent": 18
+      }
+    ]
+  },
+  {
+    "title": "Drools Focus Adult Super Premium Dog Food",
+    "description": "Real chicken protein formula without wheat or soy for sensitive adult dogs.",
+    "brand": "Drools",
+    "category": "Dog Dry Food",
+    "species": "DOG",
+    "lifeStage": "ADULT",
+    "breedSize": "MEDIUM",
+    "isConsumable": true,
+    "consumableNotes": "18 months shelf life. Keep away from Jaipur summer humidity.",
+    "variants": [
+      {
+        "label": "1.2 kg",
+        "sku": "DRL-FOC-AD-1200G",
+        "mrpPaise": 49900,
+        "sellingPricePaise": 44900,
+        "stockCount": 22,
+        "gstPercent": 18
+      },
+      {
+        "label": "4 kg",
+        "sku": "DRL-FOC-AD-4KG",
+        "mrpPaise": 149900,
+        "sellingPricePaise": 134900,
+        "stockCount": 9,
+        "gstPercent": 18
+      }
+    ]
+  },
+  {
+    "title": "Farmina N&D Pumpkin Lamb & Blueberry Mini",
+    "description": "Grain-free Italian kibble crafted for small breed adult dogs with antioxidant-rich blueberry.",
+    "brand": "Farmina",
+    "category": "Dog Dry Food",
+    "species": "DOG",
+    "lifeStage": "ADULT",
+    "breedSize": "TOY_SMALL",
+    "isConsumable": true,
+    "consumableNotes": "18 months expiry from mfg date. Grain-free lamb & pumpkin recipe.",
+    "variants": [
+      {
+        "label": "800 g",
+        "sku": "FAR-ND-LAMB-800G",
+        "mrpPaise": 99000,
+        "sellingPricePaise": 92000,
+        "stockCount": 4,
+        "gstPercent": 18
+      },
+      {
+        "label": "2.5 kg",
+        "sku": "FAR-ND-LAMB-2500G",
+        "mrpPaise": 269000,
+        "sellingPricePaise": 249000,
+        "stockCount": 7,
+        "gstPercent": 18
+      }
+    ]
+  },
+  {
+    "title": "Kennel Kitchen Chicken & Liver Chunks in Gravy",
+    "description": "Preservative-free wet dog food pouches made with regionally sourced chicken and liver.",
+    "brand": "Kennel Kitchen",
+    "category": "Dog Wet Food",
+    "species": "DOG",
+    "lifeStage": "ALL_STAGES",
+    "breedSize": "ALL_BREEDS",
+    "isConsumable": true,
+    "consumableNotes": "24 months shelf life unopened. Refrigerate unused portion up to 48 hours.",
+    "variants": [
+      {
+        "label": "Pack of 4 (4x100g)",
+        "sku": "KK-WET-CL-4PK",
+        "mrpPaise": 22000,
+        "sellingPricePaise": 19900,
+        "stockCount": 35,
+        "gstPercent": 18
+      },
+      {
+        "label": "Pack of 12 (12x100g)",
+        "sku": "KK-WET-CL-12PK",
+        "mrpPaise": 66000,
+        "sellingPricePaise": 58900,
+        "stockCount": 12,
+        "gstPercent": 18
+      }
+    ]
+  },
+  {
+    "title": "JerHigh Real Chicken Jerky Dog Treats",
+    "description": "Soft high-protein training treats made from real chicken breast fillets.",
+    "brand": "JerHigh",
+    "category": "Dog Treats",
+    "species": "DOG",
+    "lifeStage": "ALL_STAGES",
+    "breedSize": "ALL_BREEDS",
+    "isConsumable": true,
+    "consumableNotes": "18 months shelf life. Feed as training reward alongside fresh water.",
+    "variants": [
+      {
+        "label": "70 g",
+        "sku": "JH-CHK-70G",
+        "mrpPaise": 19500,
+        "sellingPricePaise": 17500,
+        "stockCount": 40,
+        "gstPercent": 12
+      },
+      {
+        "label": "400 g",
+        "sku": "JH-CHK-400G",
+        "mrpPaise": 79000,
+        "sellingPricePaise": 72500,
+        "stockCount": 2,
+        "gstPercent": 12
+      }
+    ]
+  },
+  {
+    "title": "Gnawlers Calcium Milk Bone Dental Chews",
+    "description": "Digestible calcium-fortified dental chews that reduce tartar buildup.",
+    "brand": "Gnawlers",
+    "category": "Dog Treats",
+    "species": "DOG",
+    "lifeStage": "ADULT",
+    "breedSize": "MEDIUM",
+    "isConsumable": true,
+    "consumableNotes": "24 months shelf life. Supervise dog during chewing.",
+    "variants": [
+      {
+        "label": "Medium (5 pcs)",
+        "sku": "GNW-MB-5PC",
+        "mrpPaise": 18000,
+        "sellingPricePaise": 15900,
+        "stockCount": 18,
+        "gstPercent": 12
+      },
+      {
+        "label": "Value Jar (30 pcs)",
+        "sku": "GNW-MB-30PC",
+        "mrpPaise": 85000,
+        "sellingPricePaise": 76900,
+        "stockCount": 6,
+        "gstPercent": 12
+      }
+    ]
+  },
+  {
+    "title": "Himalaya Erina EP Anti-Tick & Flea Dog Shampoo",
+    "description": "Herbal neem and eucalyptus conditioning shampoo for healthy coat and tick control.",
+    "brand": "Himalaya Pet",
+    "category": "Dog Grooming",
+    "species": "DOG",
+    "lifeStage": "ALL_STAGES",
+    "breedSize": "ALL_BREEDS",
+    "isConsumable": false,
+    "consumableNotes": "",
+    "variants": [
+      {
+        "label": "200 ml",
+        "sku": "HIM-ERINA-200ML",
+        "mrpPaise": 24000,
+        "sellingPricePaise": 21500,
+        "stockCount": 31,
+        "gstPercent": 18
+      },
+      {
+        "label": "450 ml",
+        "sku": "HIM-ERINA-450ML",
+        "mrpPaise": 46000,
+        "sellingPricePaise": 41900,
+        "stockCount": 11,
+        "gstPercent": 18
+      }
+    ]
+  },
+  {
+    "title": "Captain Zack Oatmeal & Aloe Conditioning Mist",
+    "description": "pH-balanced leave-in coat spray for dry skin and between-bath freshness.",
+    "brand": "Captain Zack",
+    "category": "Dog Grooming",
+    "species": "DOG",
+    "lifeStage": "ALL_STAGES",
+    "breedSize": "ALL_BREEDS",
+    "isConsumable": false,
+    "consumableNotes": "",
+    "variants": [
+      {
+        "label": "200 ml",
+        "sku": "CZ-OAT-200ML",
+        "mrpPaise": 39900,
+        "sellingPricePaise": 34900,
+        "stockCount": 14,
+        "gstPercent": 18
+      },
+      {
+        "label": "500 ml",
+        "sku": "CZ-OAT-500ML",
+        "mrpPaise": 74900,
+        "sellingPricePaise": 66900,
+        "stockCount": 0,
+        "gstPercent": 18
+      }
+    ]
+  },
+  {
+    "title": "KONG Classic Natural Rubber Chew Toy",
+    "description": "Durable bounceable rubber toy ideal for stuffing treats and easing separation anxiety.",
+    "brand": "KONG",
+    "category": "Dog Toys",
+    "species": "DOG",
+    "lifeStage": "ADULT",
+    "breedSize": "MEDIUM",
+    "isConsumable": false,
+    "consumableNotes": "",
+    "variants": [
+      {
+        "label": "Medium",
+        "sku": "KONG-CLS-M",
+        "mrpPaise": 115000,
+        "sellingPricePaise": 104900,
+        "stockCount": 9,
+        "gstPercent": 12
+      },
+      {
+        "label": "Large",
+        "sku": "KONG-CLS-L",
+        "mrpPaise": 145000,
+        "sellingPricePaise": 132000,
+        "stockCount": 4,
+        "gstPercent": 12
+      }
+    ]
+  },
+  {
+    "title": "Heads Up For Tails Orthopedic Bolster Dog Bed",
+    "description": "Memory-foam bolster bed with removable washable cotton-canvas cover for joint support.",
+    "brand": "Heads Up For Tails",
+    "category": "Dog Bedding",
+    "species": "DOG",
+    "lifeStage": "SENIOR",
+    "breedSize": "LARGE_GIANT",
+    "isConsumable": false,
+    "consumableNotes": "",
+    "variants": [
+      {
+        "label": "Medium (30x24 in)",
+        "sku": "HUFT-BED-M",
+        "mrpPaise": 349900,
+        "sellingPricePaise": 299900,
+        "stockCount": 5,
+        "gstPercent": 12
+      },
+      {
+        "label": "Large (38x28 in)",
+        "sku": "HUFT-BED-L",
+        "mrpPaise": 469900,
+        "sellingPricePaise": 419900,
+        "stockCount": 2,
+        "gstPercent": 12
+      }
+    ]
+  },
+  {
+    "title": "Trixie Reflective Nylon Padded Dog Harness",
+    "description": "Breathable chest-padded no-pull harness with 3M reflective stitching for evening walks.",
+    "brand": "Trixie",
+    "category": "Dog Accessories",
+    "species": "DOG",
+    "lifeStage": "ALL_STAGES",
+    "breedSize": "MEDIUM",
+    "isConsumable": false,
+    "consumableNotes": "",
+    "variants": [
+      {
+        "label": "Small (40-55 cm)",
+        "sku": "TRX-HAR-S",
+        "mrpPaise": 95000,
+        "sellingPricePaise": 84900,
+        "stockCount": 13,
+        "gstPercent": 12
+      },
+      {
+        "label": "Medium (55-75 cm)",
+        "sku": "TRX-HAR-M",
+        "mrpPaise": 115000,
+        "sellingPricePaise": 99900,
+        "stockCount": 8,
+        "gstPercent": 12
+      }
+    ]
+  },
+  {
+    "title": "Whiskas Ocean Fish Adult Dry Cat Food",
+    "description": "Crunchy pockets filled with omega-rich ocean fish flavor for shiny coat and vision.",
+    "brand": "Whiskas",
+    "category": "Cat Dry Food",
+    "species": "CAT",
+    "lifeStage": "ADULT",
+    "breedSize": "ALL_BREEDS",
+    "isConsumable": true,
+    "consumableNotes": "12 months shelf life. Provide clean drinking water alongside kibble.",
+    "variants": [
+      {
+        "label": "1.2 kg",
+        "sku": "WHS-OF-1200G",
+        "mrpPaise": 45000,
+        "sellingPricePaise": 41000,
+        "stockCount": 27,
+        "gstPercent": 18
+      },
+      {
+        "label": "3 kg",
+        "sku": "WHS-OF-3KG",
+        "mrpPaise": 102000,
+        "sellingPricePaise": 93500,
+        "stockCount": 10,
+        "gstPercent": 18
+      },
+      {
+        "label": "7 kg",
+        "sku": "WHS-OF-7KG",
+        "mrpPaise": 229000,
+        "sellingPricePaise": 209000,
+        "stockCount": 3,
+        "gstPercent": 18
+      }
+    ]
+  },
+  {
+    "title": "Royal Canin Persian Adult Dry Cat Food",
+    "description": "Almond-shaped kibble tailored for brachycephalic jaw pickup and hairball control.",
+    "brand": "Royal Canin",
+    "category": "Cat Dry Food",
+    "species": "CAT",
+    "lifeStage": "ADULT",
+    "breedSize": "ALL_BREEDS",
+    "isConsumable": true,
+    "consumableNotes": "18 months shelf life. Contains psyllium & omega-3 for long-coat care.",
+    "variants": [
+      {
+        "label": "400 g",
+        "sku": "RC-PER-400G",
+        "mrpPaise": 52000,
+        "sellingPricePaise": 48500,
+        "stockCount": 16,
+        "gstPercent": 18
+      },
+      {
+        "label": "2 kg",
+        "sku": "RC-PER-2KG",
+        "mrpPaise": 225000,
+        "sellingPricePaise": 209000,
+        "stockCount": 6,
+        "gstPercent": 18
+      }
+    ]
+  },
+  {
+    "title": "Me-O Kitten Ocean Fish Dry Cat Food",
+    "description": "Taurine and vitamin C enriched starter kibble for kittens up to 12 months.",
+    "brand": "Me-O",
+    "category": "Cat Dry Food",
+    "species": "CAT",
+    "lifeStage": "PUPPY_KITTEN",
+    "breedSize": "ALL_BREEDS",
+    "isConsumable": true,
+    "consumableNotes": "18 months shelf life. Store sealed away from moisture.",
+    "variants": [
+      {
+        "label": "1.1 kg",
+        "sku": "MEO-KIT-OF-1100G",
+        "mrpPaise": 39000,
+        "sellingPricePaise": 35500,
+        "stockCount": 21,
+        "gstPercent": 18
+      },
+      {
+        "label": "2.8 kg",
+        "sku": "MEO-KIT-OF-2800G",
+        "mrpPaise": 89000,
+        "sellingPricePaise": 81500,
+        "stockCount": 0,
+        "gstPercent": 18
+      }
+    ]
+  },
+  {
+    "title": "Sheba Maguro & Bream Wet Cat Food Pouches",
+    "description": "Tender flaked tuna and bream in savory jelly crafted for picky adult cats.",
+    "brand": "Sheba",
+    "category": "Cat Wet Food",
+    "species": "CAT",
+    "lifeStage": "ADULT",
+    "breedSize": "ALL_BREEDS",
+    "isConsumable": true,
+    "consumableNotes": "24 months shelf life. Serve at room temperature.",
+    "variants": [
+      {
+        "label": "Pack of 6 (6x70g)",
+        "sku": "SHB-MB-6PK",
+        "mrpPaise": 39000,
+        "sellingPricePaise": 36000,
+        "stockCount": 24,
+        "gstPercent": 18
+      },
+      {
+        "label": "Pack of 12 (12x70g)",
+        "sku": "SHB-MB-12PK",
+        "mrpPaise": 78000,
+        "sellingPricePaise": 69900,
+        "stockCount": 8,
+        "gstPercent": 18
+      }
+    ]
+  },
+  {
+    "title": "Purepet Creamy Tuna Lickable Cat Treats",
+    "description": "Hydrating puree sticks enriched with taurine and prebiotics for bonding and pill masking.",
+    "brand": "Purepet",
+    "category": "Cat Treats",
+    "species": "CAT",
+    "lifeStage": "ALL_STAGES",
+    "breedSize": "ALL_BREEDS",
+    "isConsumable": true,
+    "consumableNotes": "18 months shelf life. Feed up to 2 sachets daily.",
+    "variants": [
+      {
+        "label": "4 x 15 g",
+        "sku": "PP-LICK-TUNA-4",
+        "mrpPaise": 14900,
+        "sellingPricePaise": 12900,
+        "stockCount": 42,
+        "gstPercent": 12
+      },
+      {
+        "label": "12 x 15 g",
+        "sku": "PP-LICK-TUNA-12",
+        "mrpPaise": 39900,
+        "sellingPricePaise": 34900,
+        "stockCount": 15,
+        "gstPercent": 12
+      }
+    ]
+  },
+  {
+    "title": "Catsan Ultra Clumping Lavender Cat Litter",
+    "description": "Low-dust mineral bentonite litter that locks odor and forms tight scoopable clumps.",
+    "brand": "Catsan",
+    "category": "Cat Litter & Hygiene",
+    "species": "CAT",
+    "lifeStage": "ALL_STAGES",
+    "breedSize": "ALL_BREEDS",
+    "isConsumable": false,
+    "consumableNotes": "",
+    "variants": [
+      {
+        "label": "5 L",
+        "sku": "CATSAN-LAV-5L",
+        "mrpPaise": 55000,
+        "sellingPricePaise": 49900,
+        "stockCount": 19,
+        "gstPercent": 12
+      },
+      {
+        "label": "10 L",
+        "sku": "CATSAN-LAV-10L",
+        "mrpPaise": 99000,
+        "sellingPricePaise": 89900,
+        "stockCount": 4,
+        "gstPercent": 12
+      }
+    ]
+  },
+  {
+    "title": "Trixie Sisal Wave Cat Scratching Board",
+    "description": "Curved sisal and plush scratching lounge infused with catnip to protect home furniture.",
+    "brand": "Trixie",
+    "category": "Cat Toys",
+    "species": "CAT",
+    "lifeStage": "ALL_STAGES",
+    "breedSize": "ALL_BREEDS",
+    "isConsumable": false,
+    "consumableNotes": "",
+    "variants": [
+      {
+        "label": "Standard (50 cm)",
+        "sku": "TRX-SCR-50",
+        "mrpPaise": 129900,
+        "sellingPricePaise": 114900,
+        "stockCount": 7,
+        "gstPercent": 12
+      },
+      {
+        "label": "XL Lounge (62 cm)",
+        "sku": "TRX-SCR-62",
+        "mrpPaise": 169900,
+        "sellingPricePaise": 149900,
+        "stockCount": 3,
+        "gstPercent": 12
+      }
+    ]
+  },
+  {
+    "title": "M-Pets Self-Cleaning Slicker Cat Brush",
+    "description": "Fine bent-wire bristles with one-click hair release button for daily deshedding.",
+    "brand": "M-Pets",
+    "category": "Cat Grooming",
+    "species": "CAT",
+    "lifeStage": "ALL_STAGES",
+    "breedSize": "ALL_BREEDS",
+    "isConsumable": false,
+    "consumableNotes": "",
+    "variants": [
+      {
+        "label": "Small",
+        "sku": "MPET-BRUSH-S",
+        "mrpPaise": 45000,
+        "sellingPricePaise": 39900,
+        "stockCount": 11,
+        "gstPercent": 18
+      },
+      {
+        "label": "Medium",
+        "sku": "MPET-BRUSH-M",
+        "mrpPaise": 55000,
+        "sellingPricePaise": 47900,
+        "stockCount": 9,
+        "gstPercent": 18
+      }
+    ]
+  },
+  {
+    "title": "Taiyo Pluss Discovery Budgie & Parakeet Seed Mix",
+    "description": "Triple-cleaned millet, canary seed, and niger blend fortified with vitamins.",
+    "brand": "Taiyo",
+    "category": "Bird Food",
+    "species": "BIRD",
+    "lifeStage": "ALL_STAGES",
+    "breedSize": "ALL_BREEDS",
+    "isConsumable": true,
+    "consumableNotes": "12 months shelf life. Keep in airtight container away from moisture.",
+    "variants": [
+      {
+        "label": "500 g",
+        "sku": "TYO-BUD-500G",
+        "mrpPaise": 16000,
+        "sellingPricePaise": 14500,
+        "stockCount": 30,
+        "gstPercent": 5
+      },
+      {
+        "label": "1.2 kg",
+        "sku": "TYO-BUD-1200G",
+        "mrpPaise": 34000,
+        "sellingPricePaise": 29900,
+        "stockCount": 12,
+        "gstPercent": 5
+      }
+    ]
+  },
+  {
+    "title": "Vitapol Karmeo Cockatiel & Lovebird Daily Mix",
+    "description": "Natural striped sunflower, safflower, and millet mix for medium hookbills.",
+    "brand": "Vitapol",
+    "category": "Bird Food",
+    "species": "BIRD",
+    "lifeStage": "ADULT",
+    "breedSize": "ALL_BREEDS",
+    "isConsumable": true,
+    "consumableNotes": "18 months shelf life. Check hull freshness before serving.",
+    "variants": [
+      {
+        "label": "500 g",
+        "sku": "VTP-CKT-500G",
+        "mrpPaise": 29000,
+        "sellingPricePaise": 25900,
+        "stockCount": 8,
+        "gstPercent": 5
+      },
+      {
+        "label": "2.5 kg",
+        "sku": "VTP-CKT-2500G",
+        "mrpPaise": 119000,
+        "sellingPricePaise": 105000,
+        "stockCount": 2,
+        "gstPercent": 5
+      }
+    ]
+  },
+  {
+    "title": "Boltz Natural Cuttlefish Bone & Calcium Block",
+    "description": "Natural marine cuttlebone with cage clip for beak trimming and mineral support.",
+    "brand": "Boltz",
+    "category": "Bird Treats",
+    "species": "BIRD",
+    "lifeStage": "ALL_STAGES",
+    "breedSize": "ALL_BREEDS",
+    "isConsumable": true,
+    "consumableNotes": "24 months shelf life. Replace if soiled.",
+    "variants": [
+      {
+        "label": "Pack of 2",
+        "sku": "BLZ-CUT-2PK",
+        "mrpPaise": 15000,
+        "sellingPricePaise": 12900,
+        "stockCount": 25,
+        "gstPercent": 0
+      },
+      {
+        "label": "Pack of 5",
+        "sku": "BLZ-CUT-5PK",
+        "mrpPaise": 32000,
+        "sellingPricePaise": 27900,
+        "stockCount": 0,
+        "gstPercent": 0
+      }
+    ]
+  },
+  {
+    "title": "Trixie Natural Wood Bird Swing & Perch Set",
+    "description": "Bark-wood perch and bell swing set for budgies, finches, and lovebirds.",
+    "brand": "Trixie",
+    "category": "Bird Accessories",
+    "species": "BIRD",
+    "lifeStage": "ALL_STAGES",
+    "breedSize": "ALL_BREEDS",
+    "isConsumable": false,
+    "consumableNotes": "",
+    "variants": [
+      {
+        "label": "Small (15 cm)",
+        "sku": "TRX-BSWG-S",
+        "mrpPaise": 29900,
+        "sellingPricePaise": 24900,
+        "stockCount": 14,
+        "gstPercent": 12
+      },
+      {
+        "label": "Medium (22 cm)",
+        "sku": "TRX-BSWG-M",
+        "mrpPaise": 39900,
+        "sellingPricePaise": 34900,
+        "stockCount": 7,
+        "gstPercent": 12
+      }
+    ]
+  },
+  {
+    "title": "Versele-Laga Sun-Cured Timothy Hay",
+    "description": "High-fiber aromatic timothy hay for rabbits, guinea pigs, and chinchillas.",
+    "brand": "Versele-Laga",
+    "category": "Small Pet Food",
+    "species": "SMALL_PET",
+    "lifeStage": "ALL_STAGES",
+    "breedSize": "ALL_BREEDS",
+    "isConsumable": true,
+    "consumableNotes": "18 months shelf life. Keep dry to prevent mold.",
+    "variants": [
+      {
+        "label": "500 g",
+        "sku": "VL-TIM-500G",
+        "mrpPaise": 49000,
+        "sellingPricePaise": 44900,
+        "stockCount": 16,
+        "gstPercent": 0
+      },
+      {
+        "label": "1 kg",
+        "sku": "VL-TIM-1KG",
+        "mrpPaise": 89000,
+        "sellingPricePaise": 79900,
+        "stockCount": 4,
+        "gstPercent": 0
+      }
+    ]
+  },
+  {
+    "title": "Vitapol Karmeo Complete Rabbit Pellets",
+    "description": "Alfalfa, carrot, and grain pellets formulated for balanced rabbit digestion.",
+    "brand": "Vitapol",
+    "category": "Small Pet Food",
+    "species": "SMALL_PET",
+    "lifeStage": "ADULT",
+    "breedSize": "ALL_BREEDS",
+    "isConsumable": true,
+    "consumableNotes": "18 months shelf life. Feed alongside unlimited hay and water.",
+    "variants": [
+      {
+        "label": "500 g",
+        "sku": "VTP-RAB-500G",
+        "mrpPaise": 28000,
+        "sellingPricePaise": 24900,
+        "stockCount": 18,
+        "gstPercent": 5
+      },
+      {
+        "label": "2.5 kg",
+        "sku": "VTP-RAB-2500G",
+        "mrpPaise": 115000,
+        "sellingPricePaise": 99900,
+        "stockCount": 5,
+        "gstPercent": 5
+      }
+    ]
+  },
+  {
+    "title": "Chipsi Classic Dust-Free Pine Bedding",
+    "description": "Absorbent softwood shavings for hamster, guinea pig, and rabbit habitats.",
+    "brand": "Chipsi",
+    "category": "Small Pet Bedding",
+    "species": "SMALL_PET",
+    "lifeStage": "ALL_STAGES",
+    "breedSize": "ALL_BREEDS",
+    "isConsumable": false,
+    "consumableNotes": "",
+    "variants": [
+      {
+        "label": "1 kg (15 L)",
+        "sku": "CHP-BED-1KG",
+        "mrpPaise": 26000,
+        "sellingPricePaise": 22900,
+        "stockCount": 22,
+        "gstPercent": 12
+      },
+      {
+        "label": "3.2 kg (60 L)",
+        "sku": "CHP-BED-3200G",
+        "mrpPaise": 69000,
+        "sellingPricePaise": 61900,
+        "stockCount": 6,
+        "gstPercent": 12
+      }
+    ]
+  },
+  {
+    "title": "Trixie Willow & Applewood Chew Sticks",
+    "description": "Untreated natural twigs to support healthy incisor wear for rodents and rabbits.",
+    "brand": "Trixie",
+    "category": "Small Pet Toys",
+    "species": "SMALL_PET",
+    "lifeStage": "ALL_STAGES",
+    "breedSize": "ALL_BREEDS",
+    "isConsumable": false,
+    "consumableNotes": "",
+    "variants": [
+      {
+        "label": "100 g Bundle",
+        "sku": "TRX-CHEW-100G",
+        "mrpPaise": 19900,
+        "sellingPricePaise": 17500,
+        "stockCount": 14,
+        "gstPercent": 12
+      },
+      {
+        "label": "250 g Bundle",
+        "sku": "TRX-CHEW-250G",
+        "mrpPaise": 39900,
+        "sellingPricePaise": 34900,
+        "stockCount": 3,
+        "gstPercent": 12
+      }
+    ]
+  },
+  {
+    "title": "Optimum Micro Pellet Tropical Fish Food",
+    "description": "Non-clouding floating micro pellets with spirulina for vibrant color and immunity.",
+    "brand": "Optimum",
+    "category": "Fish Food",
+    "species": "FISH",
+    "lifeStage": "ALL_STAGES",
+    "breedSize": "ALL_BREEDS",
+    "isConsumable": true,
+    "consumableNotes": "24 months shelf life. Feed twice daily what fish consume in 5 minutes.",
+    "variants": [
+      {
+        "label": "100 g",
+        "sku": "OPT-FISH-100G",
+        "mrpPaise": 11000,
+        "sellingPricePaise": 9500,
+        "stockCount": 45,
+        "gstPercent": 5
+      },
+      {
+        "label": "200 g",
+        "sku": "OPT-FISH-200G",
+        "mrpPaise": 19500,
+        "sellingPricePaise": 17500,
+        "stockCount": 20,
+        "gstPercent": 5
+      },
+      {
+        "label": "500 g",
+        "sku": "OPT-FISH-500G",
+        "mrpPaise": 42000,
+        "sellingPricePaise": 37900,
+        "stockCount": 9,
+        "gstPercent": 5
+      }
+    ]
+  },
+  {
+    "title": "Hikari Betta Bio-Gold Floating Pellets",
+    "description": "Precision color-enhancing daily diet tailored for Siamese fighting fish.",
+    "brand": "Hikari",
+    "category": "Fish Food",
+    "species": "FISH",
+    "lifeStage": "ADULT",
+    "breedSize": "ALL_BREEDS",
+    "isConsumable": true,
+    "consumableNotes": "24 months shelf life. Store tightly capped.",
+    "variants": [
+      {
+        "label": "5 g",
+        "sku": "HIK-BETTA-5G",
+        "mrpPaise": 16000,
+        "sellingPricePaise": 14500,
+        "stockCount": 26,
+        "gstPercent": 5
+      },
+      {
+        "label": "20 g",
+        "sku": "HIK-BETTA-20G",
+        "mrpPaise": 39000,
+        "sellingPricePaise": 34900,
+        "stockCount": 3,
+        "gstPercent": 5
+      }
+    ]
+  },
+  {
+    "title": "API Stress Coat Water Conditioner",
+    "description": "Aloe vera water conditioner that neutralizes chlorine, chloramines, and heavy metals.",
+    "brand": "API",
+    "category": "Fish Care",
+    "species": "FISH",
+    "lifeStage": "ALL_STAGES",
+    "breedSize": "ALL_BREEDS",
+    "isConsumable": false,
+    "consumableNotes": "",
+    "variants": [
+      {
+        "label": "118 ml",
+        "sku": "API-SC-118ML",
+        "mrpPaise": 49000,
+        "sellingPricePaise": 44500,
+        "stockCount": 12,
+        "gstPercent": 18
+      },
+      {
+        "label": "237 ml",
+        "sku": "API-SC-237ML",
+        "mrpPaise": 89000,
+        "sellingPricePaise": 79900,
+        "stockCount": 0,
+        "gstPercent": 18
+      }
+    ]
+  },
+  {
+    "title": "Sobo Bio-Sponge Aquarium Corner Filter",
+    "description": "Air-driven biological & mechanical sponge filter safe for fry, shrimp, and bettas.",
+    "brand": "Sobo",
+    "category": "Fish Accessories",
+    "species": "FISH",
+    "lifeStage": "ALL_STAGES",
+    "breedSize": "ALL_BREEDS",
+    "isConsumable": false,
+    "consumableNotes": "",
+    "variants": [
+      {
+        "label": "XY-2831 Single Sponge",
+        "sku": "SOBO-SPG-1",
+        "mrpPaise": 25000,
+        "sellingPricePaise": 21900,
+        "stockCount": 17,
+        "gstPercent": 18
+      },
+      {
+        "label": "XY-2822 Dual Sponge",
+        "sku": "SOBO-SPG-2",
+        "mrpPaise": 36000,
+        "sellingPricePaise": 31900,
+        "stockCount": 8,
+        "gstPercent": 18
+      }
+    ]
+  }
+]
